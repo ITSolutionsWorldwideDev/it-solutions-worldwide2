@@ -1,8 +1,2 @@
 // lib/slugify.ts
-export function generateSlug(title: string) {
-  return title
-    .toLowerCase()
-    .replace(/&/g, "and")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "");
-}
+export { slugify as generateSlug, slugify } from "@/utils/slugify";

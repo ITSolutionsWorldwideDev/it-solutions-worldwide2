@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { slugify } from "@/utils/slugify";
 
 import enCommon from "@/public/locales/en/common.json";
 import nlCommon from "@/public/locales/nl/common.json";
@@ -30,14 +31,6 @@ interface ApiResponse {
 }
 
 const PAGE_SIZE = 50;
-
-function slugify(title: string): string {
-  return title
-    .toLowerCase()
-    .trim()
-    .replace(/[^a-z0-9\s-]/g, "")
-    .replace(/\s+/g, "-");
-}
 
 const CareerJobsSection = ({ locale = "en" }: { locale?: string }) => {
   const translations = (
