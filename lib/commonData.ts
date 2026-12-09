@@ -158,6 +158,10 @@ export const clientLogos = [
     src: "/assets/images/logos/Hemmersbach_Logo.png",
     alt: "Hemmersbach",
   },
+  {
+    src: "/assets/images/logos/VVE Zuytland 1.png",
+    alt: "VVE Zuytland",
+  },
 ];
 
 export const logosSlider2 = [
@@ -202,6 +206,7 @@ export const logosSlider = [
   "/assets/images/logos/Ank Veda.png",
   "/assets/images/logos/Detacta_Logo.webp",
   "/assets/images/logos/Hemmersbach_Logo.png",
+  "/assets/images/logos/VVE Zuytland 1.png",
 ];
 
 export const getServicesData = (t: (key: string) => string, locale: string) => [
