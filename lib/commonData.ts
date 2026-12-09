@@ -1,6 +1,6 @@
 export const clientLogos = [
   {
-    src: "/assets/images/clients2/alseas.png",
+    src: "/assets/images/logos/Allseas.png",
     alt: "Allseas",
   },
   {
@@ -123,16 +123,16 @@ export const clientLogos = [
 
 
   {
-    src: "/assets/images/clients2/alseas.png",
+    src: "/assets/images/logos/Allseas.png",
     alt: "Allseas",
   },
   {
-    src: "/assets/images/logos/altas-corpo.svg",
-    alt: "Altas Corpo",
+    src: "/assets/images/logos/aflas copco.png",
+    alt: "Atlas Copco",
   },
   {
     src: "/assets/images/logos/hdp.png",
-    alt: "HDU",
+    alt: "Heavy Duty Parts",
   },
   {
     src: "/assets/images/logos/Mel 'n Nel.webp",
@@ -141,6 +141,22 @@ export const clientLogos = [
   {
     src: "/assets/images/logos/werk-helden.svg",
     alt: "Werk Helden",
+  },
+  {
+    src: "/assets/images/logos/stora.jpg",
+    alt: "Stora Enso",
+  },
+  {
+    src: "/assets/images/logos/Ank Veda.png",
+    alt: "Ank Veda",
+  },
+  {
+    src: "/assets/images/logos/Detacta_Logo.webp",
+    alt: "Detacta Projects",
+  },
+  {
+    src: "/assets/images/logos/Hemmersbach_Logo.png",
+    alt: "Hemmersbach",
   },
 ];
 
@@ -151,7 +167,7 @@ export const logosSlider2 = [
   { src: "/assets/images/albelli.webp" },
   { src: "/assets/images/kent.webp" },
   { src: "/assets/images/ddgroup.webp" },
-  { src: "/assets/images/clients2/alseas.png" },
+  { src: "/assets/images/logos/Allseas.png" },
   { src: "/assets/images/clients2/grolz.webp" },
   { src: "/assets/images/clients2/hasaan.webp" },
   { src: "/assets/images/clients2/hbc.png" },
@@ -161,7 +177,7 @@ export const logosSlider2 = [
 ];
 
 export const logosSlider = [
-  "/assets/images/clients2/alseas.png",
+  "/assets/images/logos/Allseas.png",
   "/assets/images/clients2/grolz.webp",
   "/assets/images/clients2/hasaan.webp",
   "/assets/images/clients2/hbc.png",
@@ -178,10 +194,14 @@ export const logosSlider = [
   "/assets/images/babylon.svg",
   "/assets/images/THE_NEWWAYS_LOGO.webp",
   "/assets/images/portugees_to_go.svg",
-  "/assets/images/logos/altas-corpo.svg",
+  "/assets/images/logos/aflas copco.png",
   "/assets/images/logos/hdp.png",
   "/assets/images/logos/Mel 'n Nel.webp",
   "/assets/images/logos/werk-helden.svg",
+  "/assets/images/logos/stora.jpg",
+  "/assets/images/logos/Ank Veda.png",
+  "/assets/images/logos/Detacta_Logo.webp",
+  "/assets/images/logos/Hemmersbach_Logo.png",
 ];
 
 export const getServicesData = (t: (key: string) => string, locale: string) => [
