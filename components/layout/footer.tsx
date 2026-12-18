@@ -128,8 +128,9 @@ export default function Footer() {
           <p>© 2026 IT Solutions Worldwide. All rights reserved.</p>
           <div className="flex flex-wrap gap-6">
             <a href="mailto:info@itsolutionsworldwide.com" className="hover:text-white">info@itsolutionsworldwide.com</a>
-            <span>Chamber of Commerce No. 72768916</span>
-            <button onClick={() => window.dispatchEvent(new Event("open-cookie-settings"))} className="underline hover:text-white">Cookie Settings</button>
+            <span>{t?.chamberOfCommerce || "Chamber of Commerce No. 72768916"}</span>
+            <span>{t?.vatNumber || "VAT (BTW) No. NL859230107B01"}</span>
+            <button onClick={() => window.dispatchEvent(new Event("open-cookie-settings"))} className="underline hover:text-white">{t?.cookieSettings || "Cookie Settings"}</button>
           </div>
         </div>
       </div>
